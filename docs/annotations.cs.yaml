@@ -12,7 +12,7 @@
 VmsTablePublication:
   feedType:
     ndic: Identifikátor zdroje dat, ze kterého zpráva pochází, např.
-      `x-source:cz-ndic_d2-vms-table-fixed-pull-v3`. Formát určují atributy `@profileName` a `@profileVersion`.
+      `x-source:cz-ndic_d2-vms-table-fixed-v3`. Formát určují atributy `@profileName` a `@profileVersion`.
   publicationTime:
     ndic: Čas vytvoření obsahu publikace; nezměnil-li se obsah, zůstává původní.
   publicationCreator:

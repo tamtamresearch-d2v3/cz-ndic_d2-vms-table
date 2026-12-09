@@ -10,7 +10,7 @@
             x
  -->
 <d2:payload xmlns:vms="http://datex2.eu/schema/3/vms" xmlns:d2="http://datex2.eu/schema/3/d2Payload" xmlns:loc="http://datex2.eu/schema/3/locationReferencing" xmlns:com="http://datex2.eu/schema/3/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" modelBaseVersion="3" xsi:type="vms:VmsTablePublication" lang="cs" profileName="cz-ndic_d2-vms-table" profileVersion="1.3">
-  <com:feedType>x-source:cz-ndic_d2-vms-table-fixed-pull-v3</com:feedType>
+  <com:feedType>x-source:cz-ndic_d2-vms-table-fixed-v3</com:feedType>
   <com:publicationTime>2026-09-03T12:05:23+02:00</com:publicationTime>
   <com:publicationCreator>
     <com:country>cz</com:country>

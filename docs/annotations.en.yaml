@@ -4,7 +4,7 @@
 
 VmsTablePublication:
   feedType:
-    ndic: Identifier of the data source the message comes from, e.g. `x-source:cz-ndic_d2-vms-table-fixed-pull-v3`.
+    ndic: Identifier of the data source the message comes from, e.g. `x-source:cz-ndic_d2-vms-table-fixed-v3`.
       The format is identified by the `@profileName` and `@profileVersion` attributes.
   publicationTime:
     ndic: Time the publication content was created; if the content has not changed, the original time is kept.
