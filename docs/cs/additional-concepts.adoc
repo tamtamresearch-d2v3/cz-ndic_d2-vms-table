@@ -80,7 +80,7 @@ image::vmt-image2.png[Struktura identifikátorů,width=600,align="center"]
 ** vhodnost jejich použití posoudí odběratel.
 * Tabulky související s tímto profilem:
 ** tabulka piktogramů (identifikátor `cz-pictogram-code-list-v1.1`): `cz-pictogram-code-list.xlsx`
-   (součást balíčku specifikace `{schema-uri}.zip`, adresář `res`); sešit obsahuje listy:
+   (součást balíčku specifikace `{spec-zip}`, adresář `res`); sešit obsahuje listy:
 *** `cz-pictogram-code-list-v1.1` – piktogramy s obrázkem a popisem zakódování; verze 1.1 doplnila
     symboly lamelové značky 150{nbsp}km/h, `B20a_150` a `B20b_150`,
 *** `enumeration-values` – hodnoty výčtů publikace,
@@ -125,6 +125,31 @@ tabulek.
 ----
 include::{samplesdir}/static-1-ZPI.xml[tag=image,indent=0]
 ----
+
+[[zpracovani]]
+=== Zpracování u odběratele
+
+* *Tabulka:* publikace obsahuje aktuální popis všech řadičů v jedné verzi tabulky; řadič, který v nové verzi
+  chybí, byl zrušen, přidaný řadič je nový (<<life-cycle>>).
+* *Identifikace:* řadič určuje identifikátor a verze tabulky a identifikátor a verze řadiče, VMS index v řadiči
+  a činnou plochu index ve VMS (<<identifikace>>).
+* *Vazba na stav:* stavová publikace `x-format:cz-ndic_d2-vms-status-v1.2` odkazuje na tabulku a řadič
+  identifikátorem a verzí; odkazuje-li na verzi, kterou odběratel nemá, načte aktuální tabulku. S novým vydáním
+  sítě Global Network dostanou novou verzi tabulka i všechny řadiče, i když se nezměnily.
+* *Tabulky piktogramů a frází* slouží jen k vysvětlení, jak byl symbol zakódován; vhodnost jejich použití
+  posoudí odběratel.
+include::{kitdir}/shared/cs/zpracovani.adoc[]
+
+[[validace]]
+=== Validace
+
+include::{kitdir}/shared/cs/validace.adoc[]
+* jedinečnost identifikátoru řadiče v tabulce; `vmsIndex` v řadiči a `displayAreaIndex` ve VMS od 1 a jedinečné
+  (<<identifikace>>),
+* verze tabulky a všech řadičů ve tvaru `RRMM01` podle vydání sítě Global Network, ze kterého je poloha odvozena
+  (<<identifikace>>),
+* odkazy na grafické zobrazení řadiče a VMS se strukturou podle kapitoly Odkazy na grafické zobrazení,
+* kardinality zúžené pravidly NDIC (v tabulkách elementů tmavě modře).
 
 [[polohy]]
 == Popis polohy VMS

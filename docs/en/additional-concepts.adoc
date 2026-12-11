@@ -85,7 +85,7 @@ image::vmt-image2.png[Structure of identifiers,width=600,align="center"]
 ** whether to use them is up to the subscriber.
 * Tables related to this profile:
 ** pictogram table (identifier `cz-pictogram-code-list-v1.1`): `cz-pictogram-code-list.xlsx` (part of
-   the specification package `{schema-uri}.zip`, folder `res`); the workbook contains the sheets:
+   the specification package `{spec-zip}`, folder `res`); the workbook contains the sheets:
 *** `cz-pictogram-code-list-v1.1` – pictograms with an image and a description of their coding; version 1.1
     added the prism sign symbols for 150{nbsp}km/h, `B20a_150` and `B20b_150`,
 *** `enumeration-values` – enumeration values of the publication,
@@ -130,6 +130,32 @@ areas and supplementary panels.
 ----
 include::{samplesdir}/static-1-ZPI.xml[tag=image,indent=0]
 ----
+
+[[zpracovani]]
+=== Processing by the consumer
+
+* *Table:* the publication contains the current description of all controllers in one table version; a controller
+  missing from a new version has been removed, an added controller is new (<<life-cycle>>).
+* *Identification:* a controller is determined by the table identifier and version and the controller identifier
+  and version, a VMS by its index in the controller and a display area by its index in the VMS (<<identifikace>>).
+* *Link to the status:* the status publication `x-format:cz-ndic_d2-vms-status-v1.2` refers to the table and the
+  controller by identifier and version; if it refers to a version the consumer does not have, the consumer loads
+  the current table. With a new Global Network release the table and all controllers get a new version even if
+  they have not changed.
+* *Pictogram and phrase tables* only explain how a symbol was encoded; the consumer assesses whether to use them.
+include::{kitdir}/shared/en/zpracovani.adoc[]
+
+[[validace]]
+=== Validation
+
+include::{kitdir}/shared/en/validace.adoc[]
+* uniqueness of the controller identifier in the table; `vmsIndex` in the controller and `displayAreaIndex` in the
+  VMS starting from 1 and unique (<<identifikace>>),
+* the version of the table and all controllers in the form `YYMM01` according to the Global Network release from
+  which the location is derived (<<identifikace>>),
+* links to the graphical representation of the controller and the VMS with the structure according to the section
+  on references to graphical representation,
+* cardinalities restricted by NDIC rules (dark blue in the element tables).
 
 [[polohy]]
 == VMS location
