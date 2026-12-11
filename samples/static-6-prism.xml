@@ -12,12 +12,12 @@
     <com:confidentiality>noRestriction</com:confidentiality>
     <com:informationStatus>real</com:informationStatus>
   </vms:headerInformation>
-  <vms:vmsControllerTable id="CzechVmsTable-fixedVms" version="260601">
+  <vms:vmsControllerTable id="CzechVmsTable-fixedVms" version="251201">
     <vms:informationManager>
       <com:country>cz</com:country>
       <com:nationalIdentifier>NDIC</com:nationalIdentifier>
     </vms:informationManager>
-    <vms:vmsController id="D3-150-cb-p1" version="260601">
+    <vms:vmsController id="D3-150-cb-p1" version="251201">
       <vms:numberOfVms>2</vms:numberOfVms>
       <vms:externalIdentifier>https://mobilitydata.rsd.cz/VMS/D3-150-cb-p1</vms:externalIdentifier>
       <vms:vms vmsIndex="1">
